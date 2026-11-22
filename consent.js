@@ -19,7 +19,7 @@
       '#mgc-consent p{margin:0;flex:1 1 320px;color:#c9c4b8}' +
       '#mgc-consent a{color:#f2eee4;text-underline-offset:2px}' +
       '#mgc-consent .btns{display:flex;gap:10px;flex:0 0 auto}' +
-      '#mgc-consent button{font-family:"Inter",system-ui,-apple-system,sans-serif;letter-spacing:.02em;font-weight:500;' +
+      '#mgc-consent button{min-height:44px;min-width:44px;font-family:"Inter",system-ui,-apple-system,sans-serif;letter-spacing:.02em;font-weight:500;' +
       'font-size:13.5px;border:none;border-radius:2px;padding:11px 22px;cursor:pointer}' +
       '#mgc-accept{background:#f2eee4;color:#161513}' +
       '#mgc-accept:hover{background:#ffffff}' +
