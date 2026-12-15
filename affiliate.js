@@ -1,9 +1,5 @@
-/* MensGoldChains.com — Amazon affiliate tag injector
- * When your Amazon Associates tracking ID for this site is ready
- * (e.g. "mensgold-20"), paste it below, save, and re-upload THIS FILE.
- * Until then links work untagged (no commission is tracked).
- */
-window.AMAZON_TAG = "mensgoldcha05-20";   /* <-- e.g. "mensgold-20" */
+/* MensGoldChains.com — adds the Amazon Associates tag (mensgoldcha05-20) to every amazon.com link on the page. Do not remove. */
+window.AMAZON_TAG = "mensgoldcha05-20";
 document.addEventListener("DOMContentLoaded", function () {
   var tag = (window.AMAZON_TAG || "").trim();
   if (!tag) return;
