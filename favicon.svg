@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
-  <rect width="100" height="100" rx="20" fill="#161513"/>
-  <rect x="32" y="20" width="36" height="60" rx="18" fill="none" stroke="#f2eee4" stroke-width="11"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><rect width="100" height="100" rx="20" fill="#161513"/><path transform="translate(12.347 74.667) scale(0.03673 -0.03673)" fill="#f2eee4" d="M1847 112 2005 55V0H1413V55L1570 106L1496 1134L1042 -9H863L399 1130L339 112L496 55V0H45V55L205 112L283 1233L115 1298V1352H607L1028 298L1446 1352H1917V1298L1760 1241Z"/></svg>
